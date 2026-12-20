@@ -1,6 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:DA70D6&height=200&section=header&text=weenkom4ik2&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="weenkom4ik2 banner" />
+  <img src="profile.svg" width="900" alt="weenkom4ik2 profile">
 </div>
+
+---
+
 <p align="center">
   <img src="https://img.shields.io/badge/Batch-4B0082?style=for-the-badge&logo=windows-terminal&logoColor=white" alt="Batch" />
   <img src="https://img.shields.io/badge/VS_Code-8A2BE2?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
