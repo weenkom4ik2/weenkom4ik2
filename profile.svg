@@ -1,0 +1,124 @@
+<svg width="900" height="440" viewBox="0 0 900 440" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0514"/>
+      <stop offset="50%" stop-color="#150b2b"/>
+      <stop offset="100%" stop-color="#0d0718"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#bc8cff"/>
+      <stop offset="50%" stop-color="#e2c5ff"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#bc8cff"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="900" height="440" fill="url(#bg)" rx="14"/>
+
+  <!-- СЕТКА -->
+  <g opacity="0.12" stroke="#8b5cf6" stroke-width="0.6">
+    <path d="M0 60 H900 M0 120 H900 M0 180 H900 M0 240 H900 M0 300 H900 M0 360 H900 M0 420 H900"/>
+    <path d="M60 0 V440 M120 0 V440 M180 0 V440 M240 0 V440 M300 0 V440 M360 0 V440 M420 0 V440 M480 0 V440 M540 0 V440 M600 0 V440 M660 0 V440 M720 0 V440 M780 0 V440 M840 0 V440"/>
+    <animate attributeName="opacity" values="0.08;0.22;0.08" dur="5s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- ЧАСТИЦЫ -->
+  <g fill="#bc8cff" opacity="0.7">
+    <circle cx="80" cy="40" r="2"><animate attributeName="cy" values="40;420;40" dur="8s" repeatCount="indefinite"/></circle>
+    <circle cx="180" cy="90" r="1.6"><animate attributeName="cy" values="90;410;90" dur="9s" begin="1s" repeatCount="indefinite"/></circle>
+    <circle cx="290" cy="20" r="2.2"><animate attributeName="cy" values="20;420;20" dur="7s" begin="0.4s" repeatCount="indefinite"/></circle>
+    <circle cx="420" cy="60" r="1.8"><animate attributeName="cy" values="60;410;60" dur="10s" begin="2s" repeatCount="indefinite"/></circle>
+    <circle cx="560" cy="30" r="2"><animate attributeName="cy" values="30;420;30" dur="8.5s" begin="0.7s" repeatCount="indefinite"/></circle>
+    <circle cx="700" cy="80" r="1.7"><animate attributeName="cy" values="80;410;80" dur="9.5s" begin="1.5s" repeatCount="indefinite"/></circle>
+    <circle cx="830" cy="50" r="2.3"><animate attributeName="cy" values="50;420;50" dur="7.5s" begin="0.2s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- ТИТУЛ -->
+  <g filter="url(#glow)">
+    <text x="450" y="72" text-anchor="middle" fill="url(#titleGrad)" font-family="Segoe UI, sans-serif" font-size="38" font-weight="bold" letter-spacing="4">
+      weenkom4ik2
+    </text>
+  </g>
+
+  <text x="450" y="100" text-anchor="middle" fill="#a78bfa" font-family="Consolas, monospace" font-size="12" letter-spacing="2">
+    BATCH DEVELOPER · ZOV ZAPRET
+  </text>
+
+  <rect x="250" y="114" width="400" height="1.5" rx="1" fill="url(#lineGrad)">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="3.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- ТЕРМИНАЛ -->
+  <rect x="80" y="136" width="740" height="250" rx="12" fill="#0f081d" stroke="#3b2266" stroke-width="1.5"/>
+
+  <rect x="80" y="136" width="740" height="34" rx="12" fill="#160d2b"/>
+  <rect x="80" y="157" width="740" height="13" fill="#160d2b"/>
+  <circle cx="100" cy="153" r="5" fill="#ff4b4b"/>
+  <circle cx="116" cy="153" r="5" fill="#ffd166"/>
+  <circle cx="132" cy="153" r="5" fill="#3fb950"/>
+  <text x="150" y="157" fill="#8b7aa8" font-family="Consolas, monospace" font-size="11">C:\Windows\system32\cmd.exe - run.bat</text>
+
+  <!-- BATCH КОД -->
+  <g font-family="Consolas, monospace" font-size="13">
+    <text x="102" y="192" fill="#8b7aa8">1</text>
+    <text x="124" y="192" fill="#bc8cff">@echo</text>
+    <text x="176" y="192" fill="#e2c5ff">off</text>
+
+    <text x="102" y="216" fill="#8b7aa8">2</text>
+    <text x="124" y="216" fill="#bc8cff">set</text>
+    <text x="156" y="216" fill="#e2c5ff">DEV</text>
+    <text x="188" y="216" fill="#8b7aa8">=</text>
+    <text x="204" y="216" fill="#c4b5fd">weenkom4ik2</text>
+
+    <text x="102" y="240" fill="#8b7aa8">3</text>
+    <text x="124" y="240" fill="#bc8cff">set</text>
+    <text x="156" y="240" fill="#e2c5ff">STACK</text>
+    <text x="204" y="240" fill="#8b7aa8">=</text>
+    <text x="220" y="240" fill="#c4b5fd">Batch PowerShell Python HTML CSS SVG Git</text>
+
+    <text x="102" y="264" fill="#8b7aa8">4</text>
+    <text x="124" y="264" fill="#bc8cff">set</text>
+    <text x="156" y="264" fill="#e2c5ff">FOCUS</text>
+    <text x="204" y="264" fill="#8b7aa8">=</text>
+    <text x="220" y="264" fill="#c4b5fd">zov-zapret network bypass</text>
+
+    <text x="102" y="288" fill="#8b7aa8">5</text>
+    <text x="124" y="288" fill="#bc8cff">if</text>
+    <text x="148" y="288" fill="#d2a8ff">exist</text>
+    <text x="196" y="288" fill="#c4b5fd">winws.exe</text>
+    <text x="276" y="288" fill="#d2a8ff">(</text>
+
+    <text x="148" y="312" fill="#bc8cff">echo</text>
+    <text x="188" y="312" fill="#3fb950">zapret already running</text>
+
+    <text x="148" y="336" fill="#bc8cff">taskkill</text>
+    <text x="212" y="336" fill="#d2a8ff">/f /im</text>
+    <text x="276" y="336" fill="#c4b5fd">winws.exe</text>
+    <text x="356" y="336" fill="#d2a8ff">)</text>
+
+    <text x="102" y="360" fill="#8b7aa8">6</text>
+    <text x="124" y="360" fill="#bc8cff">start</text>
+    <text x="172" y="360" fill="#c4b5fd">ws.bat</text>
+    <text x="220" y="360" fill="#8b7aa8">&amp;</text>
+    <text x="236" y="360" fill="#bc8cff">echo</text>
+    <text x="276" y="360" fill="#3fb950">%DEV% online</text>
+
+    <!-- ПЛАВНЫЙ КУРСОР -->
+    <rect x="404" y="350" width="8" height="14" fill="#bc8cff">
+      <animate attributeName="opacity" values="1;0.15;1" dur="2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <rect x="0" y="0" width="900" height="440" fill="none" stroke="#3b2266" stroke-width="2" rx="14"/>
+</svg>
